@@ -7,6 +7,8 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from openai import OpenAI
 
+import utils.transport
+import utils.session
 # Initialize API Gateway
 app = FastAPI(title="AQP Operational Backend API")
 
